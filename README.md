@@ -6,7 +6,7 @@
 
 I work with finance and operations teams to explain discrepancies, compare marketing channels and automate repetitive reporting. I’m interested in data analyst, financial analyst and BI reporting roles.
 
-[**Interactive portfolio ↗**](https://rajanjha13.github.io/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/rajanjha13/) &nbsp; · &nbsp; [Résumé](https://rajanjha13.github.io/Rajan_Jh_Resume.pdf)
+[**Interactive portfolio ↗**](https://rajanjha13.github.io/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/rajanjha13/) &nbsp; · &nbsp; [Résumé](https://drive.google.com/file/d/1Ina7Zz2XvcjvlRhIVwUKelHHsvvYd5mY/view?usp=sharing)
 
 ## Explore my work
 
