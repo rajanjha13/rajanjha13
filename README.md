@@ -1,4 +1,4 @@
-<img align="right" width="144" alt="Illustrated portrait of Rajan" src="https://raw.githubusercontent.com/rajanjha13/rajanjha13.github.io/main/avatar.png">
+<img align="right" width="144" alt="Rajan Kumar Jha" src="https://raw.githubusercontent.com/rajanjha13/rajanjha13.github.io/42121540506cb6743f08ee693d67292ebd6359d6/avatar.png">
 
 # Rajan Kumar Jha
 
